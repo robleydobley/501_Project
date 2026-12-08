@@ -1,8 +1,9 @@
 #!/usr/bin/env python
+import wandb
 import argparse
 import logging
 import pathlib
-import wandb
+
 
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)-15s %(message)s")
@@ -16,7 +17,7 @@ def go(args):
     # Create a W&B run in the project `exercise_1`. Set the option `job_type="upload_file"`:
 
     # YOUR CODE HERE
-    wandb.init(project="exercise_1", job_type="upload_file")
+    run = wandb.init(project="exercise_1", job_type="upload_file")
 
     # Create an instance of the class `wandb.Artifact`. Use the `artifact_name` parameter to
     # fill the keyword `name` when constructing the `wandb.Artifact` class. Use the parameters
